@@ -1,21 +1,3 @@
 {
-  "licenses": {
-    "AX-5131ADEB-64276B94": {
-      "masterKey": "AX-5131ADEB-64276B94",
-      "discordUserId": "849194934975987724",
-      "username": "ax_849194934975987724",
-      "createdAt": "2026-11-30T06:31:06.845Z",
-      "products": [
-        {
-          "product": "uidbypassv2",
-          "duration": "999",
-          "key": "AB",
-          "subscription": "AX UID V2",
-          "createdAt": "2026-11-30T06:31:42.653Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        }
-      ]
-    }
-  }
+  "licenses": {}
 }
