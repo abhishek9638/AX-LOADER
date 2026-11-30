@@ -32,6 +32,15 @@
           "createdAt": "2026-11-23T10:53:13.637Z",
           "createdBy": "1482627299395371269",
           "source": "license-create"
+        },
+        {
+          "product": "optimizer",
+          "duration": "999",
+          "key": "PROABHI",
+          "subscription": "AX OPTIMIZER",
+          "createdAt": "2026-11-30T09:37:29.847Z",
+          "createdBy": "1482627299395371269",
+          "source": "license-create"
         }
       ]
     },
