@@ -41,6 +41,15 @@
           "createdAt": "2026-11-30T09:37:29.847Z",
           "createdBy": "1482627299395371269",
           "source": "license-create"
+        },
+        {
+          "product": "uidbypassv2",
+          "duration": "999",
+          "key": "ABHI",
+          "subscription": "AX UID V2",
+          "createdAt": "2026-11-30T09:42:38.444Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     },
