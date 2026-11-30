@@ -293,6 +293,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "AX": {
+      "masterKey": "AX",
+      "discordUserId": "849194934975987724",
+      "username": "ax_849194934975987724",
+      "createdAt": "2026-11-30T06:56:42.193Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "AX",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-11-30T06:56:42.193Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
