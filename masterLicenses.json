@@ -105,23 +105,6 @@
         }
       ]
     },
-    "AX-ALEXIEE01": {
-      "masterKey": "AX-ALEXIEE01",
-      "discordUserId": "1328614335236538389",
-      "username": "ax_1328614335236538389",
-      "createdAt": "2026-11-26T06:05:20.762Z",
-      "products": [
-        {
-          "product": "aimkill",
-          "duration": "30",
-          "key": "AX-ALEXIEE01",
-          "subscription": "AX AIMKILL",
-          "createdAt": "2026-11-26T06:05:20.762Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        }
-      ]
-    },
     "AX-ABIR": {
       "masterKey": "AX-ABIR",
       "discordUserId": "1380218177190887424",
