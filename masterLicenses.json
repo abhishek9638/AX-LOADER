@@ -293,6 +293,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "VGVAGETA": {
+      "masterKey": "VGVAGETA",
+      "discordUserId": "1535165957897592842",
+      "username": "ax_1535165957897592842",
+      "createdAt": "2026-11-30T08:55:46.560Z",
+      "products": [
+        {
+          "product": "aimkill",
+          "duration": "999",
+          "key": "VGVAGETA",
+          "subscription": "AX AIMKILL",
+          "createdAt": "2026-11-30T08:55:46.560Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
