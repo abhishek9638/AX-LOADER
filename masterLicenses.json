@@ -320,6 +320,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "AX-ALEXIEE": {
+      "masterKey": "AX-ALEXIEE",
+      "discordUserId": "1328614335236538389",
+      "username": "ax_1328614335236538389",
+      "createdAt": "2026-11-30T14:09:48.517Z",
+      "products": [
+        {
+          "product": "aimkill",
+          "duration": "30",
+          "key": "AX-ALEXIEE",
+          "subscription": "AX AIMKILL",
+          "createdAt": "2026-11-30T14:09:48.517Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
