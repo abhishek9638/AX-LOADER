@@ -326,6 +326,15 @@
           "createdAt": "2026-11-30T14:15:44.187Z",
           "createdBy": "1535165957897592842",
           "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "777",
+          "key": "ABHICHOD",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-11-30T14:15:44.567Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
         }
       ]
     }
