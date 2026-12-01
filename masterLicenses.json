@@ -337,6 +337,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "PRUTHIVI": {
+      "masterKey": "PRUTHIVI",
+      "discordUserId": "1116612403745013832",
+      "username": "ax_1116612403745013832",
+      "createdAt": "2026-12-01T14:10:01.079Z",
+      "products": [
+        {
+          "product": "silentaim",
+          "duration": "7",
+          "key": "PRUTHIVI",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-01T14:10:01.079Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
