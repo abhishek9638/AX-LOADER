@@ -326,6 +326,15 @@
           "createdAt": "2026-12-01T10:11:57.991Z",
           "createdBy": "1482627299395371269",
           "source": "license-create"
+        },
+        {
+          "product": "optimizer",
+          "duration": "999",
+          "key": "DONABHI",
+          "subscription": "AX OPTIMIZER",
+          "createdAt": "2026-12-01T10:11:58.107Z",
+          "createdBy": "1482627299395371269",
+          "source": "license-create"
         }
       ]
     }
