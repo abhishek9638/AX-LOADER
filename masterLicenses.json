@@ -1,58 +1,5 @@
 {
   "licenses": {
-    "PROABHI": {
-      "masterKey": "PROABHI",
-      "discordUserId": "1482627299395371269",
-      "username": "ax_1482627299395371269",
-      "createdAt": "2026-11-23T10:53:12.867Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "999",
-          "key": "PROABHI",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-11-23T10:53:12.867Z",
-          "createdBy": "1482627299395371269",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "999",
-          "key": "PROABHI",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-11-23T10:53:13.257Z",
-          "createdBy": "1482627299395371269",
-          "source": "license-create"
-        },
-        {
-          "product": "aimkill",
-          "duration": "999",
-          "key": "PROABHI",
-          "subscription": "AX AIMKILL",
-          "createdAt": "2026-11-23T10:53:13.637Z",
-          "createdBy": "1482627299395371269",
-          "source": "license-create"
-        },
-        {
-          "product": "optimizer",
-          "duration": "999",
-          "key": "PROABHI",
-          "subscription": "AX OPTIMIZER",
-          "createdAt": "2026-11-30T09:37:29.847Z",
-          "createdBy": "1482627299395371269",
-          "source": "license-create"
-        },
-        {
-          "product": "uidbypassv2",
-          "duration": "999",
-          "key": "ABHI",
-          "subscription": "AX UID V2",
-          "createdAt": "2026-11-30T09:42:38.444Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        }
-      ]
-    },
     "EDITOR": {
       "masterKey": "EDITOR",
       "discordUserId": "1322476349369356358",
