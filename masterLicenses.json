@@ -308,6 +308,15 @@
           "createdAt": "2026-12-01T10:11:57.255Z",
           "createdBy": "1482627299395371269",
           "source": "license-create"
+        },
+        {
+          "product": "aimkill",
+          "duration": "999",
+          "key": "DONABHI",
+          "subscription": "AX AIMKILL",
+          "createdAt": "2026-12-01T10:11:57.614Z",
+          "createdBy": "1482627299395371269",
+          "source": "license-create"
         }
       ]
     }
