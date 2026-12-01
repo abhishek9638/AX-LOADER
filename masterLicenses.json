@@ -317,6 +317,15 @@
           "createdAt": "2026-12-01T10:11:57.614Z",
           "createdBy": "1482627299395371269",
           "source": "license-create"
+        },
+        {
+          "product": "uidbypassv2",
+          "duration": "999",
+          "key": "DONABHI",
+          "subscription": "AX UID V2",
+          "createdAt": "2026-12-01T10:11:57.991Z",
+          "createdBy": "1482627299395371269",
+          "source": "license-create"
         }
       ]
     }
