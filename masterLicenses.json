@@ -231,6 +231,15 @@
           "createdAt": "2026-11-28T15:23:11.595Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "uidbypassv2",
+          "duration": "999",
+          "key": "EVOLT",
+          "subscription": "AX UID V2",
+          "createdAt": "2026-12-01T07:04:20.974Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     },
