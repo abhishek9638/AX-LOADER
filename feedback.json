@@ -97,9 +97,10 @@
       "discord_id": "1482627299395371269",
       "last_feedback_date": "2026-11-30",
       "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Feedback submitted on 2026-11-30 in Discord"
+      "terminated": true,
+      "terminate_until": "2028-04-14 00:00:00",
+      "note": "Terminated for 500 days until 2028-04-14 00:00:00",
+      "terminate_reason": "."
     },
     {
       "key": "AX-UR-ANSHUL",
