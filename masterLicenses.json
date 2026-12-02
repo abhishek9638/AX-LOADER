@@ -319,6 +319,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "AYUSH": {
+      "masterKey": "AYUSH",
+      "discordUserId": "1335929345994133574",
+      "username": "ax_1335929345994133574",
+      "createdAt": "2026-12-02T14:53:51.596Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "AYUSH",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-02T14:53:51.596Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
