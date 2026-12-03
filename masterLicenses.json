@@ -346,32 +346,6 @@
           "source": "license-create"
         }
       ]
-    },
-    "PRUTHVI": {
-      "masterKey": "PRUTHVI",
-      "discordUserId": "1116612403745013832",
-      "username": "ax_1116612403745013832",
-      "createdAt": "2026-12-02T18:50:39.110Z",
-      "products": [
-        {
-          "product": "silentaim",
-          "duration": "7",
-          "key": "PRUTHVI",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-02T18:50:39.110Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        },
-        {
-          "product": "internal",
-          "duration": "30",
-          "key": "PRITHVI",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-02T18:51:13.241Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        }
-      ]
     }
   }
 }
