@@ -370,6 +370,15 @@
           "createdAt": "2026-12-03T10:59:24.483Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "30",
+          "key": "STF-ABHI",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-03T10:59:24.912Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
