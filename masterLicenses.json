@@ -355,6 +355,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "STF-ABHI": {
+      "masterKey": "STF-ABHI",
+      "discordUserId": "1482627299395371269",
+      "username": "ax_1482627299395371269",
+      "createdAt": "2026-12-03T10:59:24.483Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "30",
+          "key": "STF-ABHI",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-03T10:59:24.483Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
