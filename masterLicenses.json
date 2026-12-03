@@ -381,6 +381,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "SHIVAM": {
+      "masterKey": "SHIVAM",
+      "discordUserId": "1555800995148075100",
+      "username": "ax_1555800995148075100",
+      "createdAt": "2026-12-03T14:06:05.178Z",
+      "products": [
+        {
+          "product": "aimkill",
+          "duration": "1",
+          "key": "SHIVAM",
+          "subscription": "AX AIMKILL",
+          "createdAt": "2026-12-03T14:06:05.178Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
