@@ -242,32 +242,6 @@
         }
       ]
     },
-    "ABHI999": {
-      "masterKey": "ABHI999",
-      "discordUserId": "1482627299395371269",
-      "username": "ax_1482627299395371269",
-      "createdAt": "2026-12-01T14:16:40.093Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "999",
-          "key": "ABHI999",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-01T14:16:40.093Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        },
-        {
-          "product": "optimizerlite",
-          "duration": "777",
-          "key": "ABHIEEE",
-          "subscription": "AX OPTIMIZER LITE",
-          "createdAt": "2026-12-02T12:22:20.585Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        }
-      ]
-    },
     "AYUSH": {
       "masterKey": "AYUSH",
       "discordUserId": "1335929345994133574",
