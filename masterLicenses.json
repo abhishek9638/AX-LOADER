@@ -388,6 +388,15 @@
           "createdAt": "2026-12-03T10:59:25.308Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "uidbypass",
+          "duration": "30",
+          "key": "STF-ABHI",
+          "subscription": "AX UID",
+          "createdAt": "2026-12-03T10:59:25.684Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
