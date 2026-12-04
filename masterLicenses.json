@@ -424,6 +424,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "BOZZZ": {
+      "masterKey": "BOZZZ",
+      "discordUserId": "1558738727226843198",
+      "username": "ax_1558738727226843198",
+      "createdAt": "2026-12-04T06:35:36.379Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "1",
+          "key": "BOZZZ",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-04T06:35:36.379Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
