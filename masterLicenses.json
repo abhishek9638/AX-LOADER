@@ -422,6 +422,15 @@
           "createdAt": "2026-12-04T06:35:00.548Z",
           "createdBy": "1535165957897592842",
           "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "1",
+          "key": "XEROX",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-04T08:18:04.379Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
         }
       ]
     },
