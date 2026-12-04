@@ -407,6 +407,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "ZEROX": {
+      "masterKey": "ZEROX",
+      "discordUserId": "1573592677260460130",
+      "username": "ax_1573592677260460130",
+      "createdAt": "2026-12-04T06:35:00.548Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "1",
+          "key": "ZEROX",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-04T06:35:00.548Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
