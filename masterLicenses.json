@@ -380,6 +380,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "ABHIBHAI": {
+      "masterKey": "ABHIBHAI",
+      "discordUserId": "1116612403745013832",
+      "username": "ax_1116612403745013832",
+      "createdAt": "2026-12-05T13:10:00.684Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "66",
+          "key": "ABHIBHAI",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-05T13:10:00.684Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
