@@ -38,7 +38,6 @@
       "terminate_until": "",
       "note": "Feedback submitted on 2026-12-05 in Discord"
     },
-    
     {
       "key": "AYUSH",
       "discord_id": "1335929345994133574",
@@ -116,6 +115,15 @@
       "key": "AX-UR-ANSHUL",
       "discord_id": "1372443677565128735",
       "last_feedback_date": "2026-11-27",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Created via /license-create by axxiter"
+    },
+    {
+      "key": "AX-WHO_KNOWS",
+      "discord_id": "1116612403745013832",
+      "last_feedback_date": "2026-12-05",
       "max_feedback_days": 7,
       "terminated": false,
       "terminate_until": "",
