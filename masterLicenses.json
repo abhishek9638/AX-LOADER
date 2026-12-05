@@ -389,6 +389,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "CLASS11": {
+      "masterKey": "CLASS11",
+      "discordUserId": "1535165957897592842",
+      "username": "ax_1535165957897592842",
+      "createdAt": "2026-12-05T08:49:02.870Z",
+      "products": [
+        {
+          "product": "silentaim",
+          "duration": "99",
+          "key": "CLASS11",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-05T08:49:02.870Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
