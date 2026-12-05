@@ -380,23 +380,6 @@
           "source": "license-create"
         }
       ]
-    },
-    "AX-WHO_KNOWS": {
-      "masterKey": "AX-WHO_KNOWS",
-      "discordUserId": "1116612403745013832",
-      "username": "ax_1116612403745013832",
-      "createdAt": "2026-12-05T09:03:51.108Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "25",
-          "key": "AX-WHO_KNOWS",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-05T09:03:51.108Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        }
-      ]
     }
   }
 }
