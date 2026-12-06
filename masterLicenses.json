@@ -371,23 +371,6 @@
           "source": "license-create"
         }
       ]
-    },
-    "BRANXO": {
-      "masterKey": "BRANXO",
-      "discordUserId": "1391685153209978920",
-      "username": "ax_1391685153209978920",
-      "createdAt": "2026-12-06T14:59:41.304Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "1",
-          "key": "BRANXO",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-06T14:59:41.304Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        }
-      ]
     }
   }
 }
