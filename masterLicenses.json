@@ -397,23 +397,6 @@
           "source": "license-create"
         }
       ]
-    },
-    "ZIXU": {
-      "masterKey": "ZIXU",
-      "discordUserId": "1391685153209978920",
-      "username": "ax_1391685153209978920",
-      "createdAt": "2026-12-06T10:23:44.758Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "1",
-          "key": "ZIXU",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-06T10:23:44.758Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        }
-      ]
     }
   }
 }
