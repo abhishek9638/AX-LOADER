@@ -351,6 +351,15 @@
           "createdAt": "2026-12-07T15:53:14.897Z",
           "createdBy": "1535165957897592842",
           "source": "license-create"
+        },
+        {
+          "product": "aimkill",
+          "duration": "1",
+          "key": "ABHIDON",
+          "subscription": "AX AIMKILL",
+          "createdAt": "2026-12-07T15:53:15.265Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
         }
       ]
     }
