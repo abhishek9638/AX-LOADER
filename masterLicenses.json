@@ -370,23 +370,6 @@
           "source": "license-create"
         }
       ]
-    },
-    "TRAIL": {
-      "masterKey": "TRAIL",
-      "discordUserId": "1577186020431101962",
-      "username": "ax_1577186020431101962",
-      "createdAt": "2026-12-08T15:10:24.180Z",
-      "products": [
-        {
-          "product": "optimizer",
-          "duration": "1",
-          "key": "TRAIL",
-          "subscription": "AX OPTIMIZER",
-          "createdAt": "2026-12-08T15:10:24.180Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        }
-      ]
     }
   }
 }
