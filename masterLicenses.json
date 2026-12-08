@@ -377,6 +377,15 @@
           "createdAt": "2026-12-08T14:04:27.801Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "aimkill",
+          "duration": "7",
+          "key": "AX-STAFF-ABHIMAN",
+          "subscription": "AX AIMKILL",
+          "createdAt": "2026-12-08T14:04:28.194Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
