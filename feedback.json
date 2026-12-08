@@ -30,8 +30,26 @@
       "note": "Auto-restored on 2026-11-20 00:01:52"
     },
     {
-      "key": "KUNA",
+      "key": "CLASS11",
       "discord_id": "1535165957897592842",
+      "last_feedback_date": "2026-12-06",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Feedback submitted on 2026-12-06 in Discord"
+    },
+    {
+      "key": "STAFF-BHAV",
+      "discord_id": "1514101985887125628",
+      "last_feedback_date": "2026-12-06",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Feedback submitted on 2026-12-06 in Discord"
+    },
+    {
+      "key": "DON-ABHU",
+      "discord_id": "1482627299395371269",
       "last_feedback_date": "2026-12-06",
       "max_feedback_days": 7,
       "terminated": false,
