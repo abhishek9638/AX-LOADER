@@ -368,6 +368,15 @@
           "createdAt": "2026-12-08T14:04:25.955Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "7",
+          "key": "AX-STAFF-ABHIMAN",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-08T14:04:27.801Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
