@@ -353,41 +353,6 @@
           "source": "license-create"
         }
       ]
-    },
-    "AX-STAFF-ABHIMAN": {
-      "masterKey": "AX-STAFF-ABHIMAN",
-      "discordUserId": "1482627299395371269",
-      "username": "ax_1482627299395371269",
-      "createdAt": "2026-12-08T14:04:25.955Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "7",
-          "key": "AX-STAFF-ABHIMAN",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-08T14:04:25.955Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "7",
-          "key": "AX-STAFF-ABHIMAN",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-08T14:04:27.801Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "aimkill",
-          "duration": "7",
-          "key": "AX-STAFF-ABHIMAN",
-          "subscription": "AX AIMKILL",
-          "createdAt": "2026-12-08T14:04:28.194Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        }
-      ]
     }
   }
 }
