@@ -52,9 +52,10 @@
       "discord_id": "1482627299395371269",
       "last_feedback_date": "2026-12-09",
       "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Feedback submitted on 2026-12-09 in Discord"
+      "terminated": true,
+      "terminate_until": "2026-12-12 00:00:00",
+      "note": "Terminated for 3 days until 2026-12-12 00:00:00",
+      "terminate_reason": "WROND HWID RESET REASON CONTACT SUPPORT IF NOT SO !!"
     },
     {
       "key": "AYUSH",
