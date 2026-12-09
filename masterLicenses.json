@@ -355,32 +355,6 @@
         }
       ]
     },
-    "STAFF-BHAV": {
-      "masterKey": "STAFF-BHAV",
-      "discordUserId": "1514101985887125628",
-      "username": "ax_1514101985887125628",
-      "createdAt": "2026-12-07T16:59:15.787Z",
-      "products": [
-        {
-          "product": "silentaim",
-          "duration": "111",
-          "key": "STAFF-BHAV",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-07T16:59:15.787Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        },
-        {
-          "product": "aimkill",
-          "duration": "55",
-          "key": "BHAVAY",
-          "subscription": "AX AIMKILL",
-          "createdAt": "2026-12-09T15:14:17.001Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        }
-      ]
-    },
     "DON-ABHU": {
       "masterKey": "DON-ABHU",
       "discordUserId": "1482627299395371269",
