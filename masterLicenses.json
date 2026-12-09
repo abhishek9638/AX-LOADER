@@ -49,6 +49,15 @@
           "createdAt": "2026-11-25T07:23:28.569Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "aimkill",
+          "duration": "1",
+          "key": "BOT-VIP",
+          "subscription": "AX AIMKILL",
+          "createdAt": "2026-12-03T18:35:43.800Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     },
@@ -124,41 +133,6 @@
           "key": "AX-UR-ANSHUL",
           "subscription": "AX AIMKILL",
           "createdAt": "2026-11-27T07:14:21.831Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        }
-      ]
-    },
-    "AX-R1": {
-      "masterKey": "AX-R1",
-      "discordUserId": "1381899494890668113",
-      "username": "ax_1381899494890668113",
-      "createdAt": "2026-11-27T07:47:24.906Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "999",
-          "key": "AX-R1",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-11-27T07:47:24.906Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "999",
-          "key": "AX-R1",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-11-27T07:47:25.277Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "aimkill",
-          "duration": "999",
-          "key": "AX-R1",
-          "subscription": "AX AIMKILL",
-          "createdAt": "2026-11-27T07:47:25.646Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
         }
@@ -295,93 +269,6 @@
         }
       ]
     },
-    "SILENT": {
-      "masterKey": "SILENT",
-      "discordUserId": "1116612403745013832",
-      "username": "ax_1116612403745013832",
-      "createdAt": "2026-12-03T03:06:15.756Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "28",
-          "key": "SILENT",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-03T03:06:15.756Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "5",
-          "key": "SILENT",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-03T03:07:20.129Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        }
-      ]
-    },
-    "KUUNA": {
-      "masterKey": "KUUNA",
-      "discordUserId": "1535165957897592842",
-      "username": "ax_1535165957897592842",
-      "createdAt": "2026-12-03T04:50:39.582Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "11",
-          "key": "KUUNA",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-03T04:50:39.582Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "99",
-          "key": "KUNAAA",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-03T05:45:59.325Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        },
-        {
-          "product": "aimkill",
-          "duration": "44",
-          "key": "RISAB",
-          "subscription": "AX AIMKILL",
-          "createdAt": "2026-12-03T07:35:20.987Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        }
-      ]
-    },
-    "STF-ABHI": {
-      "masterKey": "STF-ABHI",
-      "discordUserId": "1482627299395371269",
-      "username": "ax_1482627299395371269",
-      "createdAt": "2026-12-03T10:59:24.483Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "30",
-          "key": "STF-ABHI",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-03T10:59:24.483Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "30",
-          "key": "STF-ABHI",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-03T10:59:24.912Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        }
-      ]
-    },
     "SHIVAM": {
       "masterKey": "SHIVAM",
       "discordUserId": "1555800995148075100",
@@ -394,6 +281,135 @@
           "key": "SHIVAM",
           "subscription": "AX AIMKILL",
           "createdAt": "2026-12-03T14:06:05.178Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
+    },
+    "BOAZZ": {
+      "masterKey": "BOAZZ",
+      "discordUserId": "1558738727226843198",
+      "username": "ax_1558738727226843198",
+      "createdAt": "2026-12-04T15:12:37.927Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "BOAZZ",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-04T15:12:37.927Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
+    },
+    "CLASS11": {
+      "masterKey": "CLASS11",
+      "discordUserId": "1535165957897592842",
+      "username": "ax_1535165957897592842",
+      "createdAt": "2026-12-05T08:49:02.870Z",
+      "products": [
+        {
+          "product": "silentaim",
+          "duration": "99",
+          "key": "CLASS11",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-05T08:49:02.870Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
+    },
+    "WHOPRU": {
+      "masterKey": "WHOPRU",
+      "discordUserId": "1116612403745013832",
+      "username": "ax_1116612403745013832",
+      "createdAt": "2026-12-05T14:19:07.510Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "25",
+          "key": "WHOPRU",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-05T14:19:07.510Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "5",
+          "key": "CLIENT",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-09T14:34:03.341Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
+    },
+    "STAFF-BHAV": {
+      "masterKey": "STAFF-BHAV",
+      "discordUserId": "1514101985887125628",
+      "username": "ax_1514101985887125628",
+      "createdAt": "2026-12-07T16:59:15.787Z",
+      "products": [
+        {
+          "product": "silentaim",
+          "duration": "111",
+          "key": "STAFF-BHAV",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-07T16:59:15.787Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
+    },
+    "DON-ABHU": {
+      "masterKey": "DON-ABHU",
+      "discordUserId": "1482627299395371269",
+      "username": "ax_1482627299395371269",
+      "createdAt": "2026-12-08T15:41:15.720Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "DON-ABHU",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-08T15:41:15.720Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        },
+        {
+          "product": "optimizer",
+          "duration": "999",
+          "key": "DON-ABHU",
+          "subscription": "AX OPTIMIZER",
+          "createdAt": "2026-12-08T15:41:15.945Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "999",
+          "key": "ABHIIIIIIIII",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-09T12:44:10.630Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
+        }
+      ]
+    },
+    "VIP": {
+      "masterKey": "VIP",
+      "discordUserId": "1491696198027837520",
+      "username": "ax_1491696198027837520",
+      "createdAt": "2026-12-09T11:04:57.501Z",
+      "products": [
+        {
+          "product": "silentaim",
+          "duration": "1",
+          "key": "VIP",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-09T11:04:57.500Z",
           "createdBy": "1535165957897592842",
           "source": "license-create"
         }

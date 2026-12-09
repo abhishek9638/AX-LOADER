@@ -30,22 +30,50 @@
       "note": "Auto-restored on 2026-11-20 00:01:52"
     },
     {
-      "key": "KUNA",
+      "key": "CLASS11",
       "discord_id": "1535165957897592842",
-      "last_feedback_date": "2026-12-03",
+      "last_feedback_date": "2026-12-09",
       "max_feedback_days": 7,
       "terminated": false,
       "terminate_until": "",
-      "note": "Feedback submitted on 2026-12-03 in Discord"
+      "note": "Feedback submitted on 2026-12-09 in Discord"
+    },
+    {
+      "key": "STAFF-BHAV",
+      "discord_id": "1514101985887125628",
+      "last_feedback_date": "2026-12-06",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Feedback submitted on 2026-12-06 in Discord"
+    },
+    {
+      "key": "DON-ABHU",
+      "discord_id": "1482627299395371269",
+      "last_feedback_date": "2026-12-09",
+      "max_feedback_days": 7,
+      "terminated": true,
+      "terminate_until": "2026-12-12 00:00:00",
+      "note": "Feedback submitted on 2026-12-09 in Discord",
+      "terminate_reason": "WROND HWID RESET REASON CONTACT SUPPORT IF NOT SO !!"
+    },
+    {
+      "key": "AYUSH",
+      "discord_id": "1335929345994133574",
+      "last_feedback_date": "2026-12-04",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Feedback submitted on 2026-12-04 in Discord"
     },
     {
       "key": "AX",
       "discord_id": "849194934975987724",
-      "last_feedback_date": "2026-12-03",
+      "last_feedback_date": "2026-12-07",
       "max_feedback_days": 7,
       "terminated": false,
       "terminate_until": "",
-      "note": "Feedback submitted on 2026-12-03 in Discord"
+      "note": "Feedback submitted on 2026-12-07 in Discord"
     },
     {
       "key": "AX-SANU003",
@@ -68,11 +96,11 @@
     {
       "key": "EDITOR",
       "discord_id": "1322476349369356358",
-      "last_feedback_date": "2026-11-30",
+      "last_feedback_date": "2026-12-08",
       "max_feedback_days": 7,
       "terminated": false,
       "terminate_until": "",
-      "note": "Feedback submitted on 2026-11-30 in Discord"
+      "note": "Feedback submitted on 2026-12-08 in Discord"
     },
     {
       "key": "AX-ABIR",
@@ -93,19 +121,28 @@
       "note": "Created via /license-create by axxiter"
     },
     {
-      "key": "PROABHI",
+      "key": "AX-STAFF-ABHIMAN",
       "discord_id": "1482627299395371269",
-      "last_feedback_date": "2026-12-02",
+      "last_feedback_date": "2026-12-08",
       "max_feedback_days": 7,
       "terminated": true,
       "terminate_until": "2028-04-14 00:00:00",
-      "note": "Feedback submitted on 2026-12-02 in Discord",
+      "note": "Created via /license-create by axxiter",
       "terminate_reason": "."
     },
     {
       "key": "AX-UR-ANSHUL",
       "discord_id": "1372443677565128735",
       "last_feedback_date": "2026-11-27",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Created via /license-create by axxiter"
+    },
+    {
+      "key": "AX-WHO_KNOWS",
+      "discord_id": "1116612403745013832",
+      "last_feedback_date": "2026-12-05",
       "max_feedback_days": 7,
       "terminated": false,
       "terminate_until": "",
