@@ -119,6 +119,15 @@
           "createdAt": "2026-12-10T09:03:32.597Z",
           "createdBy": "1322476349369356358",
           "source": "license-create"
+        },
+        {
+          "product": "silentkill",
+          "duration": "1",
+          "key": "AX",
+          "subscription": "AX SILENT KILL",
+          "createdAt": "2026-12-10T09:03:32.711Z",
+          "createdBy": "1322476349369356358",
+          "source": "license-create"
         }
       ]
     }
