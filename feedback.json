@@ -28,6 +28,15 @@
       "terminated": false,
       "terminate_until": "",
       "note": "Created via /license-create by axxiter"
+    },
+    {
+      "key": "ABH",
+      "discord_id": "849194934975987724",
+      "last_feedback_date": "2026-12-10",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Auto-enrolled on feedback submission 2026-12-10"
     }
   ]
 }
