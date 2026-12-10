@@ -3,15 +3,6 @@
   "default_max_feedback_days": 7,
   "users": [
     {
-      "key": "ABHI",
-      "discord_id": "1560257645762445372",
-      "last_feedback_date": "2026-11-27",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Feedback submitted on 2026-11-27 in Discord"
-    },
-    {
       "key": "AX-VIP-EXPIRED-USER",
       "discord_id": "987654321098765432",
       "last_feedback_date": "2026-11-01",
@@ -28,116 +19,6 @@
       "terminated": false,
       "terminate_until": "",
       "note": "Auto-restored on 2026-11-20 00:01:52"
-    },
-    {
-      "key": "CLASS11",
-      "discord_id": "1535165957897592842",
-      "last_feedback_date": "2026-12-09",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Feedback submitted on 2026-12-09 in Discord"
-    },
-    {
-      "key": "STAFF-BHAV",
-      "discord_id": "1514101985887125628",
-      "last_feedback_date": "2026-12-09",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Feedback submitted on 2026-12-09 in Discord"
-    },
-    {
-      "key": "DON-ABHU",
-      "discord_id": "1482627299395371269",
-      "last_feedback_date": "2026-12-09",
-      "max_feedback_days": 7,
-      "terminated": true,
-      "terminate_until": "2026-12-12 00:00:00",
-      "note": "Feedback submitted on 2026-12-09 in Discord",
-      "terminate_reason": "WROND HWID RESET REASON CONTACT SUPPORT IF NOT SO !!"
-    },
-    {
-      "key": "AYUSH",
-      "discord_id": "1335929345994133574",
-      "last_feedback_date": "2026-12-04",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Feedback submitted on 2026-12-04 in Discord"
-    },
-    {
-      "key": "AX",
-      "discord_id": "849194934975987724",
-      "last_feedback_date": "2026-12-07",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Feedback submitted on 2026-12-07 in Discord"
-    },
-    {
-      "key": "AX-SANU003",
-      "discord_id": "1510502667347169370",
-      "last_feedback_date": "2026-11-20",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Created via /license-create by axxiter"
-    },
-    {
-      "key": "AX-HEISEN",
-      "discord_id": "1335929345994133574",
-      "last_feedback_date": "2026-12-02",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Feedback submitted on 2026-12-02 in Discord"
-    },
-    {
-      "key": "EDITOR",
-      "discord_id": "1322476349369356358",
-      "last_feedback_date": "2026-12-08",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Feedback submitted on 2026-12-08 in Discord"
-    },
-    {
-      "key": "AX-ABIR",
-      "discord_id": "1380218177190887424",
-      "last_feedback_date": "2026-11-26",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Created via /license-create by axxiter"
-    },
-    {
-      "key": "AX-RAHIM",
-      "discord_id": "1515570372014247940",
-      "last_feedback_date": "2026-11-26",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Created via /license-create by axxiter"
-    },
-    {
-      "key": "AX-STAFF-ABHIMAN",
-      "discord_id": "1482627299395371269",
-      "last_feedback_date": "2026-12-08",
-      "max_feedback_days": 7,
-      "terminated": true,
-      "terminate_until": "2028-04-14 00:00:00",
-      "note": "Created via /license-create by axxiter",
-      "terminate_reason": "."
-    },
-    {
-      "key": "AX-UR-ANSHUL",
-      "discord_id": "1372443677565128735",
-      "last_feedback_date": "2026-11-27",
-      "max_feedback_days": 7,
-      "terminated": false,
-      "terminate_until": "",
-      "note": "Created via /license-create by axxiter"
     },
     {
       "key": "AX-WHO_KNOWS",
