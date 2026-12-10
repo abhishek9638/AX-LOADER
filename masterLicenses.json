@@ -17,32 +17,6 @@
         }
       ]
     },
-    "AB": {
-      "masterKey": "AB",
-      "discordUserId": "849194934975987724",
-      "username": "ax_849194934975987724",
-      "createdAt": "2026-12-10T07:24:52.276Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "999",
-          "key": "AB",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-10T07:24:52.276Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "999",
-          "key": "AB",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-10T07:24:52.660Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        }
-      ]
-    },
     "HISENBERG": {
       "masterKey": "HISENBERG",
       "discordUserId": "1335929345994133574",
