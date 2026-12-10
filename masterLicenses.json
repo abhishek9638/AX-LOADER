@@ -57,6 +57,15 @@
           "createdAt": "2026-12-10T07:29:01.540Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "999",
+          "key": "ABH",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-10T07:29:01.935Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
