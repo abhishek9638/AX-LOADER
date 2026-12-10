@@ -175,23 +175,6 @@
         }
       ]
     },
-    "BHAVAY": {
-      "masterKey": "BHAVAY",
-      "discordUserId": "1514101985887125628",
-      "username": "ax_1514101985887125628",
-      "createdAt": "2026-12-10T11:07:15.146Z",
-      "products": [
-        {
-          "product": "silentaim",
-          "duration": "999",
-          "key": "BHAVAY",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-10T11:07:15.146Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        }
-      ]
-    },
     "BOAZ": {
       "masterKey": "BOAZ",
       "discordUserId": "1558738727226843198",
