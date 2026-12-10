@@ -55,6 +55,15 @@
       "terminated": false,
       "terminate_until": "",
       "note": "Created via /license-create by kuna452"
+    },
+    {
+      "key": "AX-MARSHEL",
+      "discord_id": "1570418279221166272",
+      "last_feedback_date": "2026-12-10",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Created via /license-create by axxiter"
     }
   ]
 }
