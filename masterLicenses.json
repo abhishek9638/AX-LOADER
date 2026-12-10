@@ -75,6 +75,15 @@
           "createdAt": "2026-12-10T07:29:02.324Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "optimizer",
+          "duration": "999",
+          "key": "ABH",
+          "subscription": "AX OPTIMIZER",
+          "createdAt": "2026-12-10T07:29:02.432Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
