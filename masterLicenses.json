@@ -57,6 +57,15 @@
           "createdAt": "2026-12-10T07:25:44.507Z",
           "createdBy": "1535165957897592842",
           "source": "license-create"
+        },
+        {
+          "product": "aimkill",
+          "duration": "111",
+          "key": "HISENBERG",
+          "subscription": "AX AIMKILL",
+          "createdAt": "2026-12-10T07:25:44.915Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
         }
       ]
     }
