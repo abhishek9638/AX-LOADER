@@ -209,23 +209,6 @@
         }
       ]
     },
-    "STAFF": {
-      "masterKey": "STAFF",
-      "discordUserId": "1514101985887125628",
-      "username": "ax_1514101985887125628",
-      "createdAt": "2026-12-10T13:29:33.628Z",
-      "products": [
-        {
-          "product": "silentaim",
-          "duration": "11",
-          "key": "STAFF",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-10T13:29:33.628Z",
-          "createdBy": "1535165957897592842",
-          "source": "license-create"
-        }
-      ]
-    },
     "PRITHIVI": {
       "masterKey": "PRITHIVI",
       "discordUserId": "1116612403745013832",
