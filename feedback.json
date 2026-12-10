@@ -46,6 +46,15 @@
       "terminated": false,
       "terminate_until": "",
       "note": "Feedback submitted on 2026-12-10 in Discord"
+    },
+    {
+      "key": "TESTOR",
+      "discord_id": "1514101985887125628",
+      "last_feedback_date": "2026-12-10",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Created via /license-create by kuna452"
     }
   ]
 }
