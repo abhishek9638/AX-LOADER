@@ -40,6 +40,15 @@
           "createdAt": "2026-12-10T07:24:52.660Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "aimkill",
+          "duration": "999",
+          "key": "AB",
+          "subscription": "AX AIMKILL",
+          "createdAt": "2026-12-10T07:24:53.011Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
