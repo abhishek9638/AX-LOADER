@@ -110,24 +110,6 @@
           "createdAt": "2026-12-10T09:01:03.759Z",
           "createdBy": "849194934975987724",
           "source": "license-create"
-        },
-        {
-          "product": "aimkill",
-          "duration": "999",
-          "key": "EVO",
-          "subscription": "AX AIMKILL",
-          "createdAt": "2026-12-10T09:01:04.144Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "uidbypass",
-          "duration": "999",
-          "key": "EVO",
-          "subscription": "AX UID",
-          "createdAt": "2026-12-10T09:01:04.507Z",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
         }
       ]
     }
