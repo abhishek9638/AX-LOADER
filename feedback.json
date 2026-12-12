@@ -73,6 +73,15 @@
       "terminated": false,
       "terminate_until": "",
       "note": "Created via /license-create by evolt0919"
+    },
+    {
+      "key": "AX-PRATIK",
+      "discord_id": "1519030851084488840",
+      "last_feedback_date": "2026-12-12",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Created via /license-create by axxiter"
     }
   ]
 }
