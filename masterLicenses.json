@@ -85,6 +85,23 @@
           "source": "license-create"
         }
       ]
+    },
+    "AX-PRATIK": {
+      "masterKey": "AX-PRATIK",
+      "discordUserId": "1519030851084488840",
+      "username": "ax_1519030851084488840",
+      "createdAt": "2026-12-12T18:41:42.613Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "AX-PRATIK",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-12T18:41:42.613Z",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
