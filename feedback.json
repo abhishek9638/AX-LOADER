@@ -39,13 +39,13 @@
       "note": "Feedback submitted on 2026-12-13 in Discord"
     },
     {
-      "key": "KUNABHAI",
+      "key": "INTERNAL",
       "discord_id": "1535165957897592842",
       "last_feedback_date": "2026-12-13",
       "max_feedback_days": 7,
       "terminated": false,
       "terminate_until": "",
-      "note": "Feedback submitted on 2026-12-13 in Discord"
+      "note": "Created via /license-create by kuna452"
     },
     {
       "key": "TESTOR",
