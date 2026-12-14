@@ -152,6 +152,15 @@
           "createdAt": "2026-12-14T10:20:46.365Z",
           "createdBy": "1535165957897592842",
           "source": "license-create"
+        },
+        {
+          "product": "internal",
+          "duration": "30",
+          "key": "PARVEZ",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-14T10:35:35.521Z",
+          "createdBy": "1535165957897592842",
+          "source": "license-create"
         }
       ]
     }
