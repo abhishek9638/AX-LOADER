@@ -91,6 +91,15 @@
       "terminated": false,
       "terminate_until": "",
       "note": "Created via /license-create by kuna452"
+    },
+    {
+      "key": "PARVEZZ",
+      "discord_id": "1402533597830713385",
+      "last_feedback_date": "2026-12-14",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Created via /license-create by kuna452"
     }
   ]
 }
