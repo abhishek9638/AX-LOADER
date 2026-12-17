@@ -23,7 +23,7 @@
       "exeKeyType": "api",
       "sharedSameApi": false,
       "keyAuthAppName": "AX INTERNAL",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20XITERS%20INTERNAL.exe",
+      "downloadUrl": "https://s3.aiccloud.online/loader/AX%20XITERS%20INTERNAL.exe",
       "sha256": "76E34204C20248A1B284AACBCA7947869F3FB42C6F8108BA3179B22F3BD06666",
       "lastUpdate": "18.12.2026"
     },
