@@ -1,92 +1,164 @@
 {
-  "loader": {
-    "version": "1.1.1",
-    "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20XITER.exe",
-    "sha256": "86ffb980877b4e75d99f9d5badbc21a66678b4665ae8f2540eadb4a34dd64b18"
-  },
-  "products": [
-    {
-      "name": "AX XITERS INTERNAL",
-      "status": "maintenance",
-      "message": "",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20XITERS%20INTERNAL.exe",
-      "sha256": "D1E1CBA65103C79F723ACBD550C87E31F2201517B4FB6D91BFD81FDB5CC88510"
+    "loader": {
+        "version": "1.2.0",
+        "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20XITER.exe",
+        "sha256": "bedd930a4a0968719d2a70a662a785a61c2fc324c7ce2b48e1b33219d4c3c953",
+        "lastUpdate": "17.12.2026",
+        "changelog": [
+            "Obsidian BG-07 Molten Ferrofluid + 2-Pass DX11 Frosted Glass Hub UI",
+            "Updated 8-Product Catalog with Key Mode Schema & Per-Product Last Update Dates",
+            "Live Pre-Flight System Doctor diagnostics + Interactive SHA-256 Auto-Updater"
+        ]
     },
-    {
-      "name": "AX XITERS SILENT",
-      "status": "maintenance",
-      "message": "",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20XITERS%20SILENT%20AIM.exe",
-      "sha256": "485BD5C5DB21677C7E8640E0C67FB1049DB35453E73CD14F59E29952E0BAD945"
-    },
-    {
-      "name": "AX XITERS UIB BYPASS",
-      "status": "available",
-      "message": "",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/Uid%20Bypass.exe",
-      "sha256": "65C212A4C537A3D8E2CC92C1B31EC48766CE265E807B6CC2E2FCC7B3BCEB8385"
-    },
-    {
-      "name": "AX XITERS UIB BYPASS v2",
-      "status": "available",
-      "message": "",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/UID%20BYPASS%20V2.exe",
-      "sha256": "65C212A4C537A3D8E2CC92C1B31EC48766CE265E807B6CC2E2FCC7B3BCEB8385"
-    },
-    {
-      "name": "AX LIB BYPASS",
-      "status": "maintenance",
-      "message": "",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/UNIVERSAL_BUILD.exe",
-      "sha256": "ea3566c748bbbcb71d1139f1c087d04810259b321f8f03e5bd503079cbe951bf"
-    },
-    {
-      "name": "AX LIB BYPASS v2",
-      "status": "available",
-      "message": "",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/Lib%20Bypass%20V2.0.exe",
-      "sha256": "EA3566C748BBBCB71D1139F1C087D04810259B321F8F03E5BD503079CBE951BF"
-    },
-    {
-      "name": "AX AIMKILL",
-      "status": "maintenance",
-      "message": "",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20XITERS%20AIMKILL.exe",
-      "sha256": "e68e4ad228f480340877d768ff1acc739ddd530e4aaacf300b6259642506883c"
-    },
-    {
-      "name": "AX OPTIMIZER",
-      "status": "available",
-      "message": "",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20OPTI.exe",
-      "sha256": "52433cb3a068d41afde82f12d960d9d876a74b095cac085afebefad049b42d90"
-    },
-    {
-      "name": "AX AIMKILL PVT",
-      "status": "available",
-      "message": "",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20PVT%20KILL.exe",
-      "sha256": "3A7AB41633FC7D540A1ECF1789B490738710ED05BE29F7BE5E410E424BEF5946"
-    },
-    {
-      "name": "AX XITERS SILENT KILL",
-      "status": "available",
-      "message": "",
-      "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20PVT%20KILL.exe",
-      "sha256": "3A7AB41633FC7D540A1ECF1789B490738710ED05BE29F7BE5E410E424BEF5946"
-    }
-  ],
-  "updates": [
-    {
-      "tag": "PANEL UPDATE",
-      "title": "LIB BYPASS UPDATED",
-      "summary": "LIB BYPASS NOT SAFE WITH PANELS"
-    },
-    {
-      "tag": "UPDATE",
-      "title": "LIB BYPASS V2 UPDATET",
-      "summary": "."
-    }
-  ],
-  "announcement": "HELO"
+    "products": [
+        {
+            "id": "internal",
+            "name": "AX XITERS INTERNAL",
+            "displayName": "AX INTERNAL",
+            "exeName": "AX XITERS INTERNAL.exe",
+            "status": "available",
+            "message": "",
+            "maintenanceUntil": "",
+            "keyGeneration": "dual_api",
+            "loaderKeyType": "api",
+            "exeKeyType": "api",
+            "sharedSameApi": false,
+            "keyAuthAppName": "AX INTERNAL",
+            "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20XITERS%20INTERNAL.exe",
+            "sha256": "D1E1CBA65103C79F723ACBD550C87E31F2201517B4FB6D91BFD81FDB5CC88510",
+            "lastUpdate": "17.12.2026"
+        },
+        {
+            "id": "silentaim",
+            "name": "AX XITERS SILENT",
+            "displayName": "AX SILENT AIM",
+            "exeName": "AX XITERS SILENT AIM.exe",
+            "status": "available",
+            "message": "",
+            "maintenanceUntil": "",
+            "keyGeneration": "dual_api",
+            "loaderKeyType": "api",
+            "exeKeyType": "api",
+            "sharedSameApi": false,
+            "keyAuthAppName": "AX SILENT AIM",
+            "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20XITERS%20SILENT%20AIM.exe",
+            "sha256": "485BD5C5DB21677C7E8640E0C67FB1049DB35453E73CD14F59E29952E0BAD945",
+            "lastUpdate": "17.12.2026"
+        },
+        {
+            "id": "silentkill",
+            "name": "AX SILENT KILL",
+            "displayName": "AX SILENT KILL",
+            "exeName": "AX SILENT KILL.exe",
+            "status": "available",
+            "message": "",
+            "maintenanceUntil": "",
+            "keyGeneration": "loader_api_exe_manual",
+            "loaderKeyType": "api",
+            "exeKeyType": "manual",
+            "sharedSameApi": false,
+            "keyAuthAppName": "AX SILENT KILL",
+            "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20SILENT%20KILL.exe",
+            "sha256": "9D297CAB5868C4094F2A7DCF23E86DA6D4E3FABCF09420FC8582A991034DE58F",
+            "lastUpdate": "17.12.2026"
+        },
+        {
+            "id": "aimkillmax",
+            "name": "AX AIMKILL MAX",
+            "displayName": "AX AIMKILL MAX",
+            "exeName": "AX XITERS AIMKILL.exe",
+            "status": "available",
+            "message": "",
+            "maintenanceUntil": "",
+            "keyGeneration": "dual_api",
+            "loaderKeyType": "api",
+            "exeKeyType": "api",
+            "sharedSameApi": false,
+            "keyAuthAppName": "AX AIMKILL MAX",
+            "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20XITERS%20AIMKILL.exe",
+            "sha256": "FF2E725FB4B4A0BBF09D306B033151C275FB8728133E4CB30570B04AE3B005C1",
+            "lastUpdate": "17.12.2026"
+        },
+        {
+            "id": "aimkillvip",
+            "name": "AX AIMKILL VIP",
+            "displayName": "AX AIMKILL VIP",
+            "exeName": "AX AIMKILL PVT.exe",
+            "status": "available",
+            "message": "",
+            "maintenanceUntil": "",
+            "keyGeneration": "loader_api_exe_manual",
+            "loaderKeyType": "api",
+            "exeKeyType": "manual",
+            "sharedSameApi": false,
+            "keyAuthAppName": "AX AIMKILL VIP",
+            "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20AIMKILL%20PVT.exe",
+            "sha256": "47CFD8C62F01C896C6EC566C3F6FFF13FAE9F52ABEC2A221B290850A65FC188D",
+            "lastUpdate": "17.12.2026"
+        },
+        {
+            "id": "uidbypassg",
+            "name": "AX UID BYPASS G",
+            "displayName": "AX UID BYPASS G",
+            "exeName": "UID BYPASS V2.exe",
+            "status": "available",
+            "message": "",
+            "maintenanceUntil": "",
+            "keyGeneration": "shared_api",
+            "loaderKeyType": "api",
+            "exeKeyType": "api",
+            "sharedSameApi": true,
+            "keyAuthAppName": "AX UID BYPASS G",
+            "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/UID%20BYPASS%20V2.exe",
+            "sha256": "9FFA3F7218E6DD99C6AF004C661375C22C24F25BCDAFE45C29AD05F0C55718AA",
+            "lastUpdate": "17.12.2026"
+        },
+        {
+            "id": "libbypass",
+            "name": "AX LIB BYPASS",
+            "displayName": "AX LIB BYPASS",
+            "exeName": "UNIVERSAL_BUILD.exe",
+            "status": "maintenance",
+            "message": "Under safety verification; do not pair with active panels.",
+            "maintenanceUntil": "",
+            "keyGeneration": "loader_api_exe_manual",
+            "loaderKeyType": "api",
+            "exeKeyType": "manual",
+            "sharedSameApi": false,
+            "keyAuthAppName": "AX LIB BYPASS",
+            "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/UNIVERSAL_BUILD.exe",
+            "sha256": "EA3566C748BBBCB71D1139F1C087D04810259B321F8F03E5BD503079CBE951BF",
+            "lastUpdate": "17.12.2026"
+        },
+        {
+            "id": "optimizer",
+            "name": "AX OPTIMIZER",
+            "displayName": "AX OPTIMIZER",
+            "exeName": "AX OPTIMIZER.exe",
+            "status": "available",
+            "message": "",
+            "maintenanceUntil": "",
+            "keyGeneration": "shared_api",
+            "loaderKeyType": "api",
+            "exeKeyType": "api",
+            "sharedSameApi": true,
+            "keyAuthAppName": "AX OPTIMIZER",
+            "downloadUrl": "https://github.com/abhishek9638/AX-LOADER/raw/refs/heads/main/AX%20OPTIMIZER.exe",
+            "sha256": "0E43A0A364833AFFD13CEC2C6ECAD404DBDD40ED9B3AFE8E2915352E51163DEA",
+            "lastUpdate": "17.12.2026"
+        }
+    ],
+    "updates": [
+        {
+            "tag": "RELEASE 1.2.0",
+            "title": "AX LOADER v1.2.0",
+            "summary": "V3-C Obsidian + BG-07 Molten Ferrofluid DX11 UI, 8-Product Key-Mode Catalog & Interactive SHA-256 Auto-Updater."
+        },
+        {
+            "tag": "PANEL UPDATE",
+            "title": "LIB BYPASS UPDATED",
+            "summary": "LIB BYPASS NOT SAFE WITH PANELS"
+        }
+    ],
+    "announcement": ""
 }
