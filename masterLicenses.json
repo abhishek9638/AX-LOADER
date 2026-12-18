@@ -80,6 +80,27 @@
           "source": "license-create"
         }
       ]
+    },
+    "STAFF-ABHIDON": {
+      "masterKey": "STAFF-ABHIDON",
+      "discordUserId": "1482627299395371269",
+      "username": "ax_1482627299395371269",
+      "createdAt": "2026-12-18T10:25:13.379Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "STAFF-ABHIDON",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-18T10:25:13.379Z",
+          "issuedAt": "2026-12-18T10:25:13.379Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
