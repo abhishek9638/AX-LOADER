@@ -114,6 +114,27 @@
           "source": "license-create"
         }
       ]
+    },
+    "AX-MARSHEL": {
+      "masterKey": "AX-MARSHEL",
+      "discordUserId": "1570418279221166272",
+      "username": "ax_1570418279221166272",
+      "createdAt": "2026-12-18T10:40:39.303Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "AX-MARSHEL",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-18T10:40:39.302Z",
+          "issuedAt": "2026-12-18T10:40:39.302Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
