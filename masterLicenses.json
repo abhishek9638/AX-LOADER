@@ -149,54 +149,6 @@
         }
       ]
     },
-    "EVOLT": {
-      "masterKey": "EVOLT",
-      "discordUserId": "1322476349369356358",
-      "username": "ax_1322476349369356358",
-      "createdAt": "2026-12-18T12:59:29.597Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "999",
-          "key": "EVOLT",
-          "keyMode": "dual_api",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-18T12:59:29.597Z",
-          "issuedAt": "2026-12-18T12:59:29.597Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "1322476349369356358",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "999",
-          "key": "EVOLT",
-          "keyMode": "dual_api",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-18T12:59:30.041Z",
-          "issuedAt": "2026-12-18T12:59:30.041Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "1322476349369356358",
-          "source": "license-create"
-        },
-        {
-          "product": "silentkill",
-          "duration": "999",
-          "key": "EVOLT",
-          "keyMode": "loader_api_exe_manual",
-          "manualExeKey": "EVOLT",
-          "subscription": "AX SILENT KILL",
-          "createdAt": "2026-12-18T12:59:30.259Z",
-          "issuedAt": "2026-12-18T12:59:30.259Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "1322476349369356358",
-          "source": "license-create"
-        }
-      ]
-    },
     "MRCHELL": {
       "masterKey": "MRCHELL",
       "discordUserId": "1570418279221166272",
