@@ -1,3 +1,25 @@
 {
-  "licenses": {}
+  "licenses": {
+    "A": {
+      "masterKey": "A",
+      "discordUserId": "849194934975987724",
+      "username": "ax_849194934975987724",
+      "createdAt": "2026-12-18T06:52:11.070Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "A",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-18T06:52:11.070Z",
+          "issuedAt": "2026-12-18T06:52:11.070Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
+    }
+  }
 }
