@@ -10,6 +10,15 @@
       "terminated": false,
       "terminate_until": "",
       "note": "Feedback older than 7 days - user prompted to submit feedback on Discord"
+    },
+    {
+      "key": "AX-KUNA",
+      "discord_id": "1535165957897592842",
+      "last_feedback_date": "2026-12-18",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Created via /license-create by axxiter"
     }
   ]
 }
