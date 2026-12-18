@@ -135,6 +135,27 @@
           "source": "license-create"
         }
       ]
+    },
+    "BHAVAY": {
+      "masterKey": "BHAVAY",
+      "discordUserId": "1514101985887125628",
+      "username": "ax_1514101985887125628",
+      "createdAt": "2026-12-18T11:13:29.620Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "BHAVAY",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-18T11:13:29.620Z",
+          "issuedAt": "2026-12-18T11:13:29.620Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
