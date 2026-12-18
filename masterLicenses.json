@@ -33,6 +33,27 @@
           "source": "license-create"
         }
       ]
+    },
+    "AX-KUNA": {
+      "masterKey": "AX-KUNA",
+      "discordUserId": "1535165957897592842",
+      "username": "ax_1535165957897592842",
+      "createdAt": "2026-12-18T09:20:38.749Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "AX-KUNA",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-18T09:20:38.748Z",
+          "issuedAt": "2026-12-18T09:20:38.748Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
