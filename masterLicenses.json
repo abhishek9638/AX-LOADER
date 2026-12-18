@@ -58,6 +58,20 @@
           "expiry": "LIFETIME",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "libbypass",
+          "duration": "999",
+          "key": "A",
+          "keyMode": "loader_api_exe_manual",
+          "manualExeKey": "DM",
+          "subscription": "AX LIB BYPASS",
+          "createdAt": "2026-12-18T06:52:27.867Z",
+          "issuedAt": "2026-12-18T06:52:27.867Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
