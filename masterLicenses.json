@@ -52,6 +52,19 @@
           "expiry": "LIFETIME",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "999",
+          "key": "AX-KUNA",
+          "keyMode": "dual_api",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-18T09:20:39.210Z",
+          "issuedAt": "2026-12-18T09:20:39.210Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
