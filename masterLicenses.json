@@ -1,3 +1,25 @@
 {
-  "licenses": {}
+  "licenses": {
+    "ABHI": {
+      "masterKey": "ABHI",
+      "discordUserId": "849194934975987724",
+      "username": "ax_849194934975987724",
+      "createdAt": "2026-12-18T06:59:14.204Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "ABHI",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-18T06:59:14.204Z",
+          "issuedAt": "2026-12-18T06:59:14.204Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
+    }
+  }
 }
