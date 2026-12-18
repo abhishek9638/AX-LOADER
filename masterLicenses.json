@@ -78,6 +78,19 @@
           "expiry": "LIFETIME",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "optimizer",
+          "duration": "999",
+          "key": "AX-KUNA",
+          "keyMode": "shared_api",
+          "subscription": "AX OPTIMIZER",
+          "createdAt": "2026-12-18T09:20:39.932Z",
+          "issuedAt": "2026-12-18T09:20:39.932Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
