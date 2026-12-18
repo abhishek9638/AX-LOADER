@@ -182,6 +182,27 @@
           "source": "license-create"
         }
       ]
+    },
+    "EVOLTEE": {
+      "masterKey": "EVOLTEE",
+      "discordUserId": "1322476349369356358",
+      "username": "ax_1322476349369356358",
+      "createdAt": "2026-12-18T13:38:36.334Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "EVOLTEE",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-18T13:38:36.333Z",
+          "issuedAt": "2026-12-18T13:38:36.333Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
