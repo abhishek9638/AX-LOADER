@@ -1,45 +1,19 @@
 {
   "licenses": {
-    "ABHI": {
-      "masterKey": "ABHI",
+    "AX": {
+      "masterKey": "AX",
       "discordUserId": "849194934975987724",
       "username": "ax_849194934975987724",
-      "createdAt": "2026-12-18T06:59:14.204Z",
+      "createdAt": "2026-12-18T07:11:58.966Z",
       "products": [
         {
           "product": "internal",
           "duration": "999",
-          "key": "ABHI",
+          "key": "AX",
           "keyMode": "dual_api",
           "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-18T06:59:14.204Z",
-          "issuedAt": "2026-12-18T06:59:14.204Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "999",
-          "key": "ABHI",
-          "keyMode": "dual_api",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-18T06:59:22.803Z",
-          "issuedAt": "2026-12-18T06:59:22.803Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "aimkillmax",
-          "duration": "999",
-          "key": "ABHI",
-          "keyMode": "dual_api",
-          "subscription": "AX AIMKILL MAX",
-          "createdAt": "2026-12-18T06:59:23.953Z",
-          "issuedAt": "2026-12-18T06:59:23.953Z",
+          "createdAt": "2026-12-18T07:11:58.965Z",
+          "issuedAt": "2026-12-18T07:11:58.965Z",
           "expiresAt": null,
           "expiry": "LIFETIME",
           "createdBy": "849194934975987724",
