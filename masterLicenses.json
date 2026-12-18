@@ -65,6 +65,19 @@
           "expiry": "LIFETIME",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "aimkillmax",
+          "duration": "999",
+          "key": "AX-KUNA",
+          "keyMode": "dual_api",
+          "subscription": "AX AIMKILL MAX",
+          "createdAt": "2026-12-18T09:20:39.603Z",
+          "issuedAt": "2026-12-18T09:20:39.603Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
