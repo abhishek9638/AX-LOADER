@@ -215,6 +215,19 @@
           "expiry": "LIFETIME",
           "createdBy": "1322476349369356358",
           "source": "license-create"
+        },
+        {
+          "product": "aimkillmax",
+          "duration": "999",
+          "key": "EVOLT",
+          "keyMode": "dual_api",
+          "subscription": "AX AIMKILL MAX",
+          "createdAt": "2026-12-18T12:59:30.743Z",
+          "issuedAt": "2026-12-18T12:59:30.743Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "1322476349369356358",
+          "source": "license-create"
         }
       ]
     }
