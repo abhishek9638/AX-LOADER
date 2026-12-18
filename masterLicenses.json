@@ -44,6 +44,19 @@
           "expiry": "LIFETIME",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "optimizer",
+          "duration": "999",
+          "key": "ABHI",
+          "keyMode": "shared_api",
+          "subscription": "AX OPTIMIZER",
+          "createdAt": "2026-12-18T06:59:24.068Z",
+          "issuedAt": "2026-12-18T06:59:24.068Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
