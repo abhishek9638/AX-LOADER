@@ -196,6 +196,27 @@
           "source": "license-create"
         }
       ]
+    },
+    "MRCHELL": {
+      "masterKey": "MRCHELL",
+      "discordUserId": "1570418279221166272",
+      "username": "ax_1570418279221166272",
+      "createdAt": "2026-12-18T13:03:53.243Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "MRCHELL",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-18T13:03:53.243Z",
+          "issuedAt": "2026-12-18T13:03:53.243Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
