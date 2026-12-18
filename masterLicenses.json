@@ -31,32 +31,6 @@
           "expiry": "LIFETIME",
           "createdBy": "849194934975987724",
           "source": "license-create"
-        },
-        {
-          "product": "aimkillmax",
-          "duration": "999",
-          "key": "AS",
-          "keyMode": "dual_api",
-          "subscription": "AX AIMKILL MAX",
-          "createdAt": "2026-12-18T06:55:19.649Z",
-          "issuedAt": "2026-12-18T06:55:19.649Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "libbypass",
-          "duration": "999",
-          "key": "AS",
-          "keyMode": "loader_api_exe_manual",
-          "subscription": "AX LIB BYPASS",
-          "createdAt": "2026-12-18T06:55:19.753Z",
-          "issuedAt": "2026-12-18T06:55:19.753Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
         }
       ]
     }
