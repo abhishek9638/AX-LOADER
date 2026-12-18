@@ -112,6 +112,19 @@
           "expiry": "LIFETIME",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "aimkillmax",
+          "duration": "999",
+          "key": "STAFF-ABHIDON",
+          "keyMode": "dual_api",
+          "subscription": "AX AIMKILL MAX",
+          "createdAt": "2026-12-18T10:25:14.126Z",
+          "issuedAt": "2026-12-18T10:25:14.126Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
