@@ -1,39 +1,5 @@
 {
   "licenses": {
-    "AX": {
-      "masterKey": "AX",
-      "discordUserId": "849194934975987724",
-      "username": "ax_849194934975987724",
-      "createdAt": "2026-12-18T07:11:58.966Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "999",
-          "key": "AX",
-          "keyMode": "dual_api",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-18T07:11:58.965Z",
-          "issuedAt": "2026-12-18T07:11:58.965Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "999",
-          "key": "AX",
-          "keyMode": "dual_api",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-18T07:11:59.423Z",
-          "issuedAt": "2026-12-18T07:11:59.423Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        }
-      ]
-    },
     "AX-KUNA": {
       "masterKey": "AX-KUNA",
       "discordUserId": "1535165957897592842",
