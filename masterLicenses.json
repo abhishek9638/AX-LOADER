@@ -227,19 +227,6 @@
           "expiry": "LIFETIME",
           "createdBy": "849194934975987724",
           "source": "license-create"
-        },
-        {
-          "product": "optimizer",
-          "duration": "999",
-          "key": "AA",
-          "keyMode": "shared_api",
-          "subscription": "AX OPTIMIZER",
-          "createdAt": "2026-12-19T06:42:53.658Z",
-          "issuedAt": "2026-12-19T06:42:53.658Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
         }
       ]
     }
