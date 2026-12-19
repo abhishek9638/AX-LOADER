@@ -55,6 +55,15 @@
       "terminated": false,
       "terminate_until": "",
       "note": "Created via /license-create by axxiter"
+    },
+    {
+      "key": "PRATIKBHAI",
+      "discord_id": "1519030851084488840",
+      "last_feedback_date": "2026-12-19",
+      "max_feedback_days": 7,
+      "terminated": false,
+      "terminate_until": "",
+      "note": "Created via /license-create by axxiter"
     }
   ]
 }
