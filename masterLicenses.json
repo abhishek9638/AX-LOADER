@@ -229,6 +229,27 @@
           "source": "license-create"
         }
       ]
+    },
+    "PRATIKBHAI": {
+      "masterKey": "PRATIKBHAI",
+      "discordUserId": "1519030851084488840",
+      "username": "ax_1519030851084488840",
+      "createdAt": "2026-12-19T13:33:59.532Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "PRATIKBHAI",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-19T13:33:59.531Z",
+          "issuedAt": "2026-12-19T13:33:59.531Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
