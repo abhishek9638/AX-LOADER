@@ -269,6 +269,19 @@
           "expiry": "LIFETIME",
           "createdBy": "826521702535528558",
           "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "999",
+          "key": "AAA",
+          "keyMode": "dual_api",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-20T08:42:14.461Z",
+          "issuedAt": "2026-12-20T08:42:14.461Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "826521702535528558",
+          "source": "license-create"
         }
       ]
     }
