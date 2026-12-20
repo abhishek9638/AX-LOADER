@@ -250,6 +250,27 @@
           "source": "license-create"
         }
       ]
+    },
+    "AAA": {
+      "masterKey": "AAA",
+      "discordUserId": "826521702535528558",
+      "username": "ax_826521702535528558",
+      "createdAt": "2026-12-20T08:42:14.096Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "AAA",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-20T08:42:14.096Z",
+          "issuedAt": "2026-12-20T08:42:14.096Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "826521702535528558",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
