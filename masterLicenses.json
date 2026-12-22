@@ -1,52 +1,5 @@
 {
   "licenses": {
-    "AX-KUNA": {
-      "masterKey": "AX-KUNA",
-      "discordUserId": "1535165957897592842",
-      "username": "ax_1535165957897592842",
-      "createdAt": "2026-12-18T09:20:38.749Z",
-      "products": [
-        {
-          "product": "internal",
-          "duration": "999",
-          "key": "AX-KUNA",
-          "keyMode": "dual_api",
-          "subscription": "AX INTERNAL",
-          "createdAt": "2026-12-18T09:20:38.748Z",
-          "issuedAt": "2026-12-18T09:20:38.748Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "silentaim",
-          "duration": "999",
-          "key": "AX-KUNA",
-          "keyMode": "dual_api",
-          "subscription": "AX SILENT AIM",
-          "createdAt": "2026-12-18T09:20:39.210Z",
-          "issuedAt": "2026-12-18T09:20:39.210Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        },
-        {
-          "product": "aimkillmax",
-          "duration": "999",
-          "key": "AX-KUNA",
-          "keyMode": "dual_api",
-          "subscription": "AX AIMKILL MAX",
-          "createdAt": "2026-12-18T09:20:39.603Z",
-          "issuedAt": "2026-12-18T09:20:39.603Z",
-          "expiresAt": null,
-          "expiry": "LIFETIME",
-          "createdBy": "849194934975987724",
-          "source": "license-create"
-        }
-      ]
-    },
     "STAFF-ABHIDON": {
       "masterKey": "STAFF-ABHIDON",
       "discordUserId": "1482627299395371269",
