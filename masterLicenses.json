@@ -290,6 +290,19 @@
           "expiry": "LIFETIME",
           "createdBy": "849194934975987724",
           "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "999",
+          "key": "AX-5U6RE",
+          "keyMode": "dual_api",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-22T08:14:22.456Z",
+          "issuedAt": "2026-12-22T08:14:22.456Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "849194934975987724",
+          "source": "license-create"
         }
       ]
     }
