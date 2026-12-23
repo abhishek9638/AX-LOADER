@@ -339,6 +339,27 @@
           "source": "license-create"
         }
       ]
+    },
+    "AXABHIDON": {
+      "masterKey": "AXABHIDON",
+      "discordUserId": "1482627299395371269",
+      "username": "ax_1482627299395371269",
+      "createdAt": "2026-12-23T06:29:12.128Z",
+      "products": [
+        {
+          "product": "internal",
+          "duration": "999",
+          "key": "AXABHIDON",
+          "keyMode": "dual_api",
+          "subscription": "AX INTERNAL",
+          "createdAt": "2026-12-23T06:29:12.128Z",
+          "issuedAt": "2026-12-23T06:29:12.128Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "826521702535528558",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
