@@ -358,6 +358,19 @@
           "expiry": "LIFETIME",
           "createdBy": "826521702535528558",
           "source": "license-create"
+        },
+        {
+          "product": "silentaim",
+          "duration": "999",
+          "key": "AXABHIDON",
+          "keyMode": "dual_api",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-23T06:29:12.485Z",
+          "issuedAt": "2026-12-23T06:29:12.485Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "826521702535528558",
+          "source": "license-create"
         }
       ]
     }
