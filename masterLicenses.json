@@ -373,6 +373,27 @@
           "source": "license-create"
         }
       ]
+    },
+    "AX-AYUSH0069": {
+      "masterKey": "AX-AYUSH0069",
+      "discordUserId": "1335929345994133574",
+      "username": "ax_1335929345994133574",
+      "createdAt": "2026-12-23T17:05:35.460Z",
+      "products": [
+        {
+          "product": "silentaim",
+          "duration": "999",
+          "key": "AX-AYUSH0069",
+          "keyMode": "dual_api",
+          "subscription": "AX SILENT AIM",
+          "createdAt": "2026-12-23T17:05:35.460Z",
+          "issuedAt": "2026-12-23T17:05:35.460Z",
+          "expiresAt": null,
+          "expiry": "LIFETIME",
+          "createdBy": "826521702535528558",
+          "source": "license-create"
+        }
+      ]
     }
   }
 }
